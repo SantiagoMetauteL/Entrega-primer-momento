@@ -1,0 +1,5 @@
+colorama
+numpy
+pandas
+python-dateutil
+tzdata
